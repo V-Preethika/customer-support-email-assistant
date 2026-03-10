@@ -148,9 +148,6 @@ API_KEY = "your-api-key-here"
 - Sentiment analysis
 - Customer satisfaction tracking
 
-## License
-
-MIT License
 
 ## Support
 
