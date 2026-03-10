@@ -1,0 +1,57 @@
+[
+  {
+    "email_number": 1,
+    "original_email": "Hi Team,\nThe shipment with tracking ID SHP458921 was supposed to arrive at our Bangalore warehouse yesterday, but the status still shows \"In Transit\". This shipment is required urgently for store replenishment. Could you please check the status and provide an updated delivery timeline?\nRegards, Arun Mehta",
+    "analysis": {
+      "category": "Shipment Delay",
+      "summary": "Customer reports that shipment SHP458921 has not arrived at Bangalore warehouse and still shows 'In Transit' status, requiring urgent delivery.",
+      "reply": "Dear Arun,\n\nThank you for contacting us. We understand the urgency of your shipment. Our logistics team is currently investigating the status of shipment SHP458921 and will provide you with an updated delivery timeline within 24 hours.\n\nWe appreciate your patience and will keep you informed.\n\nBest regards,\nCustomer Support Team",
+      "tracking_id": "SHP458921",
+      "source": "mock"
+    }
+  },
+  {
+    "email_number": 2,
+    "original_email": "Hello,\nWe received order ORD78324 today at our Hyderabad warehouse. Unfortunately, two cartons were damaged and several items inside appear to be broken. Please advise on the next steps for reporting the damage and requesting a replacement.\nThanks, Ritika Sharma\nWarehouse Supervisor",
+    "analysis": {
+      "category": "Damaged Items",
+      "summary": "Customer received order ORD78324 with two damaged cartons and broken items inside, requesting guidance on damage reporting and replacement.",
+      "reply": "Dear Ritika,\n\nThank you for reporting this issue. We sincerely apologize for the damaged items in your shipment. Our team will immediately initiate a damage claim and arrange for replacement items to be sent to your Hyderabad warehouse.\n\nPlease reply with photos of the damaged cartons for our records. We will prioritize this replacement shipment.\n\nBest regards,\nCustomer Support Team",
+      "tracking_id": "ORD78324",
+      "source": "mock"
+    }
+  },
+  {
+    "email_number": 3,
+    "original_email": "Hi,\nWe received shipment SHP77431 today, but the invoice lists 5 cartons while only 4 cartons were delivered. Could you please investigate whether the remaining carton is still in transit?\nBest regards, Vikram Singh\nInventory Team",
+    "analysis": {
+      "category": "Missing Carton",
+      "summary": "Customer reports one carton missing in shipment SHP77431 - invoice lists 5 cartons but only 4 were delivered.",
+      "reply": "Dear Vikram,\n\nThank you for bringing this to our attention. We will immediately investigate the missing carton from shipment SHP77431. Our logistics team will verify the shipment details and track the remaining carton.\n\nWe will update you within 48 hours with the status and expected delivery date for the missing carton.\n\nBest regards,\nCustomer Support Team",
+      "tracking_id": "SHP77431",
+      "source": "mock"
+    }
+  },
+  {
+    "email_number": 4,
+    "original_email": "Hi Support Team,\nCould you please share the latest delivery ETA for shipment SHP99021? Our customer is asking for an update and we need to plan our warehouse operations accordingly.\nThanks, Rohit Jain\nSupply Chain Coordinator",
+    "analysis": {
+      "category": "Delivery ETA Request",
+      "summary": "Customer requests the latest delivery ETA for shipment SHP99021 to plan warehouse operations.",
+      "reply": "Dear Rohit,\n\nThank you for your inquiry. We are currently tracking shipment SHP99021 and will provide you with the latest delivery ETA within 2 hours.\n\nPlease check your email for the updated tracking information and delivery timeline.\n\nBest regards,\nCustomer Support Team",
+      "tracking_id": "SHP99021",
+      "source": "mock"
+    }
+  },
+  {
+    "email_number": 5,
+    "original_email": "Hello,\nWe require the proof of delivery for shipment SHP66812 delivered last week to our Chennai warehouse. Please share the signed POD or delivery confirmation document at the earliest.\nRegards, Anjali Nair\nLogistics Team",
+    "analysis": {
+      "category": "Proof of Delivery Request",
+      "summary": "Customer requests proof of delivery document for shipment SHP66812 delivered to Chennai warehouse last week.",
+      "reply": "Dear Anjali,\n\nThank you for your request. We will retrieve the signed proof of delivery (POD) for shipment SHP66812 and send it to you via email within 24 hours.\n\nIf you need any additional documentation, please let us know.\n\nBest regards,\nCustomer Support Team",
+      "tracking_id": "SHP66812",
+      "source": "mock"
+    }
+  }
+]
